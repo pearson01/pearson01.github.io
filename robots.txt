@@ -1,0 +1,2 @@
+User-agent: *
+Disallow: /CV_2026_PhD.pdf

@@ -1,19 +1,125 @@
-<!doctype html>
+<!-- Based on bio-template by JZimz: https://github.com/JZimz/bio-template -->
+<!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pearson – University of Bristol</title>
-<style>
-  body { font-family: system-ui, -apple-system, sans-serif; max-width: 40rem; margin: 0 auto; padding: 2rem 1rem; line-height: 1.6; color: #222; background: #fff; }
-  h1 { margin-bottom: 0.2rem; }
-  .sub { color: #666; margin-top: 0; }
-  @media (prefers-color-scheme: dark) { body { color: #ddd; background: #161616; } .sub { color: #999; } a { color: #8ab4f8; } }
-</style>
-</head>
-<body>
-  <h1>Pearson</h1>
-  <p class="sub">University of Bristol</p>
-  <p>Page under construction — more information coming soon.</p>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <title>Pearson – University of Bristol</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@300;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;900&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Roboto Slab', serif;
+        font-weight: 300;
+        color: #0d0f11;
+        line-height: 1.6;
+      }
+      strong {
+        font-weight: 600;
+      }
+
+      #page-home {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 60px;
+      }
+
+      /* Crop of Profile_pic.jpg centred on the face:
+         background-size zooms in, background-position picks the region. */
+      .profile-photo {
+        width: 160px;
+        height: 160px;
+        background-color: white;
+        border-radius: 50%;
+        background-repeat: no-repeat;
+        background-image: url('Profile_pic.jpg');
+        background-size: 190%;
+        background-position: 56% 58%;
+      }
+
+      .profile-text h1 {
+        font-family: 'Roboto', sans-serif;
+        font-weight: 900;
+        margin-top: 0.5em;
+        font-size: 2em;
+        text-align: center;
+      }
+
+      .page-body {
+        padding: 0 20px;
+        max-width: 520px;
+      }
+
+      .linkage {
+        font-family: 'Roboto', sans-serif;
+        margin-top: 40px;
+        text-align: center;
+        display: flex;
+        justify-content: space-evenly;
+      }
+
+      .linkage .link-item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-decoration: none;
+        font-weight: 400;
+        color: #0d0f11;
+      }
+
+      .linkage .icon {
+        height: 90px;
+        width: 90px;
+        border-radius: 50%;
+        margin-bottom: 10px;
+        background-color: #0d0f11;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .linkage .icon svg {
+        width: 45%;
+        height: 45%;
+        fill: white;
+      }
+
+      @media screen and (max-width: 400px) {
+        .linkage .icon {
+          height: 64px;
+          width: 64px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="app">
+      <div id="page-home">
+        <div class="profile-photo" role="img" aria-label="Profile photo"></div>
+        <div class="profile-text">
+          <h1>Pearson</h1>
+        </div>
+        <div class="page-body">
+          <div class="about">
+            Hello! I am a current PhD researcher in the Atmospheric Chemistry Research Group at the University of Bristol. Working between the School of Geographical Sciences and the School of Chemistry, I have been working with different inversion modelling approaches for estimating non-CO2 greenhouse gases. I have an undergraduate background in physics, and a master's degree in climate change science and policy, as well as experience in climate adjacent research in both the UK Government and the energy sector with RWE. I am due to submit my thesis at the end of June 2027, and so I am looking to explore opportunities both in and out of academia. Feel free to drop me an email, connect on LinkedIn, or check out my CV.
+          </div>
+          <div class="linkage">
+            <a href="https://www.linkedin.com/in/spearson-acrg" class="link-item linkedin">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.22 8h4.56v14H.22V8zm7.48 0h4.37v1.92h.06c.61-1.15 2.1-2.37 4.32-2.37 4.62 0 5.47 3.04 5.47 7v7.45h-4.56v-6.6c0-1.58-.03-3.6-2.2-3.6-2.2 0-2.53 1.72-2.53 3.49V22H7.7V8z"/></svg>
+              </div>
+              <div class="label">LinkedIn</div>
+            </a>
+            <a href="CV_2026_PhD.pdf" class="link-item cv" target="_blank" rel="nofollow noopener">
+              <div class="icon">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6zm-1 7V3.5L18.5 9H13zM8 13h8v1.5H8V13zm0 3.5h8V18H8v-1.5z"/></svg>
+              </div>
+              <div class="label">CV</div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
 </html>
